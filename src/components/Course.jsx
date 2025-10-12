@@ -23,7 +23,7 @@ const Content = ({ parts }) => {
 
 const Total = ({ parts }) => {
   return (
-    <p>Number of exercises {parts.reduce((acc, part) => acc + part.exercises, 0)}</p>
+    <b>total of {parts.reduce((acc, part) => acc + part.exercises, 0)} exercises</b>
   )
 }
 
